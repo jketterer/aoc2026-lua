@@ -9,4 +9,8 @@ function utils.read_file(path)
     return content
 end
 
+function utils.print_table(tableToPrint)
+    print(table.concat(tableToPrint, ", "))
+end
+
 return utils
